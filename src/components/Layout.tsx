@@ -21,7 +21,7 @@ const Layout = ({ children }: LayoutProps) => {
               <div className="flex flex-col sm:flex-row items-center space-y-1 sm:space-y-0 sm:space-x-4">
                 <div className="flex items-center space-x-1">
                   <Phone className="h-3 w-3" />
-                  <span>+234 123 456 7890</span>
+                  <a href='tel:+2348166516516'</a>
                 </div>
                 <div className="flex items-center space-x-1">
                   <Mail className="h-3 w-3" />
